@@ -9,7 +9,9 @@ type
 
     method centerToLocation(location:CLLocationCoordinate2D);
     begin
-      var regionRadius:CLLocationDistance := 1000;
+
+
+      var regionRadius: CLLocationDistance := 1000;
 
       var coordinateRegion := MKCoordinateRegionMakeWithDistance(
         location, regionRadius, regionRadius);

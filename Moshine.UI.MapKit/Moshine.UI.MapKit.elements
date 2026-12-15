@@ -37,6 +37,10 @@
   <ItemGroup Condition="'$(Target)' == 'Island.Darwin.iOS'">
     <Reference Include="MapKit" />
     <Reference Include="CoreLocation" />
+    <Reference Include="_LocationEssentials">
+      <HintPath>/Users/johnmoshakis/Library/Application Support/RemObjects Software/EBuild/SDKs/Island/Darwin/iOS 27.2/_LocationEssentials.fx</HintPath>
+      <Private>True</Private>
+    </Reference>
   </ItemGroup>
   <ItemGroup Condition="'$(Target)' == 'Toffee.iOS'">
     <Reference Include="MapKit" />
