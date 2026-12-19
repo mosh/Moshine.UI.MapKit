@@ -1,6 +1,7 @@
 ﻿namespace Moshine.UI.MapKit;
 
 uses
+  _LocationEssentials,
   MapKit;
 
 type
